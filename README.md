@@ -1,8 +1,20 @@
-# Tic-Tac-Toe AI — Minimax game
+# Tic-Tac-Toe AI — Minimax Game
 
 ## Project overview
 
 A local, human-versus-computer Tic-Tac-Toe game built with Python and Streamlit. It combines a responsive 3×3 board, a three-level AI, a persistent match record, and an in-app explanation of adversarial search. No account, external service, or network connection is needed to play.
+
+## Project authors and contributors
+
+This project was developed by:
+
+- **Buoy Chol**
+- **Donnel Oduor**
+
+Both authors are acknowledged as contributors to this project.
+
+**GitHub repository:**  
+https://github.com/buoy-g-chol/tic-tac-toe-ai
 
 ## Objectives
 
@@ -24,13 +36,13 @@ A local, human-versus-computer Tic-Tac-Toe game built with Python and Streamlit.
 
 ```text
 tic-tac-toe-ai/
-├── app.py                       # Screens, callbacks, and Streamlit UI
-├── game_logic.py                # Board rules, legal moves, and winner detection
-├── minimax.py                   # Easy, Medium, and Hard decision-making
-├── statistics_store.py          # Safe JSON loading and saving
-├── stats.json                   # Created on the first completed game
+├── app.py
+├── game_logic.py
+├── minimax.py
+├── statistics_store.py
+├── stats.json
 ├── requirements.txt
-├── .streamlit/config.toml        # Coordinated light and dark themes
+├── .streamlit/config.toml
 └── tests/
     ├── test_game.py
     ├── test_difficulty.py
